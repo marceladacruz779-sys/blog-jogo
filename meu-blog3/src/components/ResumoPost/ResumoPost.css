@@ -1,0 +1,15 @@
+.resumo-post {
+  background: #fff7ed;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.resumo-post p {
+  margin: 0;
+}
+
+.resumo-post small {
+  display: block;
+  margin-top: 0.5rem;
+  color: #7c2d12;
+}
